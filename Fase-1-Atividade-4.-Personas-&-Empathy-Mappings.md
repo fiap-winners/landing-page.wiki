@@ -1,3 +1,5 @@
+# Personas
+
 ## Persona 1
 
 **Nome**: 
@@ -41,6 +43,8 @@
 - item 1
 - item 2
 - item 3
+
+# Empathy Mappings
 
 ## Empathy Mapping 1
 
