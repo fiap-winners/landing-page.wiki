@@ -2,25 +2,25 @@
 
 ## Persona 1
 
-**Nome**: 
+**Nome**: Jessy Monteiro
 
-**Idade**:
+**Idade**: 23 anos
 
-**Cargo/Função**:
+**Cargo/Função**: Estudante
 
-**Frase de impacto**:
+**Frase de impacto**: Se quer que algo melhore comece melhorando a você mesmo.
 
-**Objectivos e necessidades**:
+**Objetivos e necessidades**:
 
-- item 1
-- item 2
-- item 3
+- Não parar de estudar. Aprender sempre
+- Conseguir boa colocação no mercado de trabalho
+- Independência para viajar
 
 **Comportamentos**:
 
-- item 1
-- item 2
-- item 3
+- Conectada, sempre on-line
+- Faz várias coisas ao mesmo tempo
+- Compartilha conhecimento com seu círculo social
 
 ## Persona 2
 
