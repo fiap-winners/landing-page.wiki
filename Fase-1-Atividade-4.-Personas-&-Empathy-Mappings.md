@@ -1,27 +1,46 @@
 ## Persona 1
 
-*Nome*: 
+**Nome**: 
 
-*Idade*:
+**Idade**:
 
-*Cargo/Função*:
+**Cargo/Função**:
 
-*Frase de impacto*:
+**Frase de impacto**:
 
-*Objectivos e necessidades*:
+**Objectivos e necessidades**:
 
 - item 1
 - item 2
 - item 3
 
-*Comportamentos*:
+**Comportamentos**:
 
 - item 1
 - item 2
 - item 3
 
 ## Persona 2
-*Nome*: 
+
+**Nome**: 
+
+**Idade**:
+
+**Cargo/Função**:
+
+**Frase de impacto**:
+
+**Objectivos e necessidades**:
+
+- item 1
+- item 2
+- item 3
+
+**Comportamentos**:
+
+- item 1
+- item 2
+- item 3
 
 ## Empathy Mapping 1
 
