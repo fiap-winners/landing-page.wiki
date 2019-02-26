@@ -48,7 +48,7 @@
 
 ## Empathy Mapping 1
 
-**Nome**:
+**Persona**:
 
 **Situação**:
 
@@ -60,7 +60,7 @@
 
 ## Empathy Mapping 2
 
-**Nome**:
+**Persona**:
 
 **Situação**:
 
@@ -72,7 +72,7 @@
 
 ## Empathy Mapping 3
 
-**Nome**:
+**Persona**:
 
 **Situação**:
 
@@ -84,7 +84,7 @@
 
 ## Empathy Mapping 4
 
-**Nome**:
+**Persona**:
 
 **Situação**:
 
