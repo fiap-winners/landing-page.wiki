@@ -28,24 +28,24 @@
 
 ## Persona 2
 
-**Nome**: 
+**Nome**: Carlos Maik
 
-**Idade**:
+**Idade**: 44 anos
 
-**Cargo/Função**:
+**Cargo/Função**: Atendente
 
-**Frase de impacto**:
+**Frase de impacto**: Devagar e sempre se chega ao longe
 
 **Objectivos e necessidades**:
 
 - item 1
 - item 2
-- item 3
+- Manter-se no emprego até a aposentadoria
 
 **Comportamentos**:
 
-- item 1
-- item 2
+- Indiferente ao clima de insatisfação das pessoas aguardando o atendimento
+- Apático nas providências das solicitações que recebe. Realiza as ações vagarosamente
 - item 3
 
 # Empathy Mappings
