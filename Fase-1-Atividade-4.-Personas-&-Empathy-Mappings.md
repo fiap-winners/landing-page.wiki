@@ -12,12 +12,16 @@
 
 **Objetivos e necessidades**:
 
+- Obter o histórico escolar acadêmico para cursar uma pós-graduação
 - Não parar de estudar. Aprender sempre
 - Conseguir boa colocação no mercado de trabalho
 - Independência para viajar
 
 **Comportamentos**:
 
+- A princípio aguarda pacientemente seu atendimento enquanto mexe no celular
+- No decorrer do tempo se mostra impaciente pela demora no atendimento das pessoas à sua frente na fila
+- Fica irritadiça durante seu atendimento quando recebe a informação do prazo de entrega de seu documento
 - Conectada, sempre on-line
 - Faz várias coisas ao mesmo tempo
 - Compartilha conhecimento com seu círculo social
