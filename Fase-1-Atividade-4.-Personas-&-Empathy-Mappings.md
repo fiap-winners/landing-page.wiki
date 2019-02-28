@@ -36,17 +36,16 @@
 
 **Frase de impacto**: Devagar e sempre se chega ao longe
 
-**Objectivos e necessidades**:
+**Objetivos e necessidades**:
 
-- item 1
-- item 2
+- Atender às pessoas que estão aguardando para não receber repreensão do seu chefe
 - Manter-se no emprego até a aposentadoria
 
 **Comportamentos**:
 
 - Indiferente ao clima de insatisfação das pessoas aguardando o atendimento
 - Apático nas providências das solicitações que recebe. Realiza as ações vagarosamente
-- item 3
+- Trabalha o necessário para não ser prejudicado
 
 ## Persona 3
 
