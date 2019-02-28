@@ -48,6 +48,33 @@
 - Apático nas providências das solicitações que recebe. Realiza as ações vagarosamente
 - item 3
 
+## Persona 3
+
+**Nome**: Brenda
+
+**Idade**: 22 anos
+
+**Cargo/Função**: Designer de Moda
+
+**Frase de impacto**: A mudança começa com às pequenas coisas.
+
+**Objetivos e necessidades**:
+
+- Ser atendida rapidamente
+- Praticidade
+- Redes sociais
+- Conseguir o documento desejado
+- Algo que facilite o atendimento
+- Tecnologia
+
+**Comportamentos**:
+
+- Ansiedade
+- Frustração
+- Felicidade
+- Irritabilidade
+- Desconforto
+
 # Empathy Mappings
 
 ## Empathy Mapping 1
@@ -76,15 +103,15 @@
 
 ## Empathy Mapping 3
 
-**Persona**:
+**Persona**: Brenda
 
-**Situação**:
+**Situação**: Aguardando ser atendida para solicitar a documentação desejada.
 
-**Fazer**:
+**Fazer**: Segurando a pasta preta, mexendo no celular de tempos em tempos, acessando redes sociais, prestando a atenção na movimentação ao seu redor.
 
-**Pensar**:
+**Pensar**: Por que não há um atendimento online pra minha necessidade; quanta demora para algo simples; apenas 2 atendentes no guichê.
 
-**Sentir**:
+**Sentir**: Ansiedade; frustração; irritabilidade; desconforto.
 
 ## Empathy Mapping 4
 
