@@ -117,11 +117,10 @@
 
 **Persona**: Luciana Silva
 
-**Situação**:: Em pé aguardando atendimento onde irá solicitar uma segunda via do histórico escolar para ingressar na faculdade pois perdeu a via original. 
+**Situação**:: Em pé aguardando atendimento onde irá solicitar a segunda via do histórico escolar para ingressar na faculdade pois perdeu a via original. 
 
-**Pensar**: "Porque ainda utilizam pasta e papeis pra armazenar documentos?", "Porque não tem um meio online para não ter que vir até aqui?", "A faculdade só me deu 10 dias para apresentar o histórico escolar o que vou fazer se demorar mais?"
+**Pensar**: "Porque ainda utilizam pasta e papeis pra armazenar documentos?", "Porque não tem um meio online para não ter que vir até aqui?", "A faculdade só me deu 10 dias para apresentar o histórico escolar e a segunda via só vai estar pronta em 60 dias oque vou fazer agora?"
 
 **Sentir**: Cansada, ansiosa, impaciente e preocupada.
 
-**Fazer**: Tentará negociar um prazo maior para entrega do documento na faculdade
-caso o prazo para confecção do histórico ultrapassar 10 dias, e irá solicitar uma cópia simples de imediato na escola para apresentar na faculdade enquanto aguarda a segunda via original.
+**Fazer**: Tentará negociar um prazo maior para entrega do documento na faculdade, e irá solicitar uma cópia simples de imediato na escola para apresentar na faculdade enquanto aguarda a segunda via original.
