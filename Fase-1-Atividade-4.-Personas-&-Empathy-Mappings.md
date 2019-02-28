@@ -52,27 +52,27 @@
 
 ## Empathy Mapping 1
 
-**Persona**:
+**Persona**: Jessy Monteiro
 
-**Situação**:
+**Situação**: Aguardando sua vez na fila para ser atendida
 
-**Fazer**:
+**Fazer**: Olhar para o celular; levantar e sentar repetidas vezes; Comentar sua indignação com outra pessoa
 
-**Pensar**:
+**Pensar**: Como esse atendente é lerdo; Só vou conseguir sair daqui em umas 2 horas; Por que os outros funcionários também não atendem as pessoas?; Que burocracia desnecessária
 
-**Sentir**:
+**Sentir**: Irritada; ansiosa; impaciente
 
 ## Empathy Mapping 2
 
-**Persona**:
+**Persona**: Jessy Monteiro
 
-**Situação**:
+**Situação**: Solicitando o documento para o atendente
 
-**Fazer**:
+**Fazer**: Pedir o adiantamento da emissão do documento; perguntar com quem poderia falar para acelerar o processo
 
-**Pensar**:
+**Pensar**: Que processo desnecessário!; Se tem um computador, por que tenho que preencher esse papel?; O boleto para pagamento sai na hora pelo computador, meu documento não!
 
-**Sentir**:
+**Sentir**: Desapontamento; indignação; cansaço
 
 ## Empathy Mapping 3
 
