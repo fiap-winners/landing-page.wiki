@@ -124,5 +124,4 @@
 **Sentir**: Cansada, ansiosa, impaciente e preocupada.
 
 **Fazer**: Tentará negociar um prazo maior para entrega do documento na faculdade
-caso o prazo para confecção do histórico ultrapassar 10 dias, e irá apresentar uma cópia simples 
-enquanto aguarda o original.
+caso o prazo para confecção do histórico ultrapassar 10 dias, e irá solicitar uma cópia simples de imediato na escola para apresentar na faculdade enquanto aguarda a segunda via original.
