@@ -115,14 +115,14 @@
 
 ## Empathy Mapping 4
 
-**Persona**:Luciana Silva
+**Persona**: Luciana Silva
 
 **Situação**:: Em pé aguardando atendimento onde irá solicitar uma segunda via do histórico escolar para ingressar na faculdade pois perdeu a via original. 
 
-**Pensar**:"Porque ainda utilizam pasta e papeis pra armazenar documentos?", "Porque não tem um meio online para não ter que vir até aqui?", "A faculdade só me deu 10 dias para apresentar o histórico escolar o que vou fazer se demorar mais?"
+**Pensar**: "Porque ainda utilizam pasta e papeis pra armazenar documentos?", "Porque não tem um meio online para não ter que vir até aqui?", "A faculdade só me deu 10 dias para apresentar o histórico escolar o que vou fazer se demorar mais?"
 
-**Sentir**:Cansada, ansiosa, impaciente e preocupada.
+**Sentir**: Cansada, ansiosa, impaciente e preocupada.
 
-**Fazer**:Tentará negociar um prazo maior para entrega do documento na faculdade
+**Fazer**: Tentará negociar um prazo maior para entrega do documento na faculdade
 caso o prazo para confecção do histórico ultrapassar 10 dias, e irá apresentar uma cópia simples 
 enquanto aguarda o original.
