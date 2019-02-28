@@ -119,7 +119,7 @@
 
 **Situação**:: Em pé aguardando atendimento onde irá solicitar uma segunda via do histórico escolar para ingressar na faculdade pois perdeu a via original. 
 
-**Pensar**:"Porque ainda utilizam pasta e papeis pra armazenar documentos?", "Porque não tem um meio online para não ter que se deslocar até o loca?", "A faculdade só me deu 10 dias para apresentar o histórico escolar o que vou fazer se demorar mais?"
+**Pensar**:"Porque ainda utilizam pasta e papeis pra armazenar documentos?", "Porque não tem um meio online para não ter que vir até aqui?", "A faculdade só me deu 10 dias para apresentar o histórico escolar o que vou fazer se demorar mais?"
 
 **Sentir**:Cansada, ansiosa, impaciente e preocupada.
 
